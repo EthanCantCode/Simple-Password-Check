@@ -30,7 +30,7 @@ else:
     print("Add a Upper and lower case letter")
 
 #Checks for special characters
-if any(x in Spec for x in Pass):
+if Spec == True:
     point += 1
 else:
     print("Add a special character")
@@ -50,4 +50,5 @@ elif point == 5:
 
 #Final score
 print(f"Password Strength: {point}/5")
+
 
